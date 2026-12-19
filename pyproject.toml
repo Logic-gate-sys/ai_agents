@@ -1,0 +1,17 @@
+[project]
+name = "modules"
+version = "0.1.0"
+description = "Skills developed using the hf.co/learn agent course. These skills are vital to porting agentic ai engineering"
+readme = "README.md"
+authors = [
+    { name = "logic-gate-sys", email = "danielkpatamia15@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+agent-course = "agent_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
